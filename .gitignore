@@ -1,0 +1,22 @@
+# Python bytecode (Cache do interpretador)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente Virtual (NUNCA suba a pasta venv)
+venv/
+env/
+ENV/
+pyvenv.cfg
+
+# Dados Locais (Saves e scores)
+highscore.txt
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Configurações de IDE (Opcional, mas mantém o repositório limpo)
+.vscode/
+.idea/
