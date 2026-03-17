@@ -6,7 +6,7 @@ Este projeto é uma reconstrução do clássico arcade de 1978, desenvolvido em 
 O desenvolvimento focou em criar um *Game Loop* eficiente, garantindo uma experiência de usuário fluida e uma arquitetura de código escalável e fácil de manter.
 
 ## 🚀 Tecnologias Utilizadas
-* **Python 3.x**: Linguagem principal.
+* **Python**: Linguagem principal.
 * **Pygame**: Biblioteca para renderização de gráficos, manipulação de sons e detecção de colisões.
 * **OOP (Object-Oriented Programming)**: Estruturação de classes para Jogador, Inimigos, Projéteis e Obstáculos.
 
